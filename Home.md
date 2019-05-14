@@ -13,3 +13,9 @@ TJS2 is a script language used in kirikiri series game engine. In kirikiri 2/Z, 
 1. Furikiri, UlyssesWu, github, https://github.com/UlyssesWu/Furikiri
 2. Nekopara Extra, NekoWorks, VNDB, https://vndb.org/v22020
 3. Literature Review: Kirikiri related projects, Project AZUSA, github, https://github.com/Project-AZUSA/KirikiriSharp/wiki/Related-Projects
+
+---
+
+## Trivials
+* The meaning of Furikiri is "Free Kiri(kiri)".
+* The official Japanese/Chinese display name of Furikiri is "福里吉里".
