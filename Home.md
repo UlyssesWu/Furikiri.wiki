@@ -1,5 +1,1 @@
-# Furikiri: The first decompiler for TJS2 language
-```
-Ulysses Wu 
-wdwxy12345@gmail.com
-```
+Furikiri is a managed TJS2 decompiler/disassembler.
